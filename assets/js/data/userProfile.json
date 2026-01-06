@@ -1,0 +1,11 @@
+{
+  "name": "Alex Dev",
+  "careerGoal": "frontend",
+  "skills": {
+    "html": "intermediate",
+    "css": "beginner",
+    "javascript": "beginner",
+    "java": "beginner",
+    "sql": "beginner"
+  }
+}

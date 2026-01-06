@@ -1,0 +1,614 @@
+{
+  "frontend": {
+    "id": "frontend",
+    "title": "Frontend Development",
+    "description": "Build user interfaces and web experiences.",
+    "skills": {
+      "html": {
+        "id": "html",
+        "title": "HTML",
+        "description": "Structure of the web",
+        "phases": [
+          {
+            "id": "html_p1",
+            "title": "Phase 1: Foundations",
+            "topics": [
+              {
+                "id": "html_p1_t1",
+                "title": "What is HTML",
+                "requires": [],
+                "description": "Understanding the backbone of the web."
+              },
+              {
+                "id": "html_p1_t2",
+                "title": "Document structure",
+                "requires": ["html_p1_t1"],
+                "description": "Doctype, html, head, and body tags."
+              },
+              {
+                "id": "html_p1_t3",
+                "title": "Head vs Body",
+                "requires": ["html_p1_t2"],
+                "description": "Metadata vs visible content."
+              },
+              {
+                "id": "html_p1_t4",
+                "title": "Basic tags",
+                "requires": ["html_p1_t3"],
+                "description": "Paragraphs, links, and text formatting."
+              }
+            ]
+          },
+          {
+            "id": "html_p2",
+            "title": "Phase 2: Content & Semantics",
+            "topics": [
+              {
+                "id": "html_p2_t1",
+                "title": "Headings",
+                "requires": ["html_p1_t4"],
+                "description": "H1 through H6 hierarchy."
+              },
+              {
+                "id": "html_p2_t2",
+                "title": "Paragraphs",
+                "requires": ["html_p2_t1"],
+                "description": "Structuring text blocks."
+              },
+              {
+                "id": "html_p2_t3",
+                "title": "Lists",
+                "requires": ["html_p2_t2"],
+                "description": "Ordered (ol) and unordered (ul) lists."
+              },
+              {
+                "id": "html_p2_t4",
+                "title": "Links",
+                "requires": ["html_p2_t3"],
+                "description": "Anchor tags and href attributes."
+              },
+              {
+                "id": "html_p2_t5",
+                "title": "Images",
+                "requires": ["html_p2_t4"],
+                "description": "Standard images only."
+              },
+              {
+                "id": "html_p2_t6",
+                "title": "Semantic tags",
+                "requires": ["html_p2_t5"],
+                "description": "Article, section, nav, aside."
+              }
+            ]
+          },
+          {
+            "id": "html_p3",
+            "title": "Phase 3: Forms & Inputs",
+            "topics": [
+              {
+                "id": "html_p3_t1",
+                "title": "Forms",
+                "requires": ["html_p2_t6"],
+                "description": "The form element container."
+              },
+              {
+                "id": "html_p3_t2",
+                "title": "Input types",
+                "requires": ["html_p3_t1"],
+                "description": "Text, password, email, number."
+              },
+              {
+                "id": "html_p3_t3",
+                "title": "Labels",
+                "requires": ["html_p3_t2"],
+                "description": "Connecting labels to inputs for a11y."
+              },
+              {
+                "id": "html_p3_t4",
+                "title": "Basic validation",
+                "requires": ["html_p3_t3"],
+                "description": "Required, min/max length attributes."
+              }
+            ]
+          },
+          {
+            "id": "html_p4",
+            "title": "Phase 4: Accessibility & SEO Basics",
+            "topics": [
+              {
+                "id": "html_p4_t1",
+                "title": "Alt text",
+                "requires": ["html_p3_t4"],
+                "description": "Providing context for images."
+              },
+              {
+                "id": "html_p4_t2",
+                "title": "Semantic importance",
+                "requires": ["html_p4_t1"],
+                "description": "Using the right tag for the job."
+              },
+              {
+                "id": "html_p4_t3",
+                "title": "Meta tags",
+                "requires": ["html_p4_t2"],
+                "description": "SEO descriptions and keywords."
+              }
+            ]
+          }
+        ],
+        "projectOutput": "Static personal webpage"
+      },
+      "css": {
+        "id": "css",
+        "title": "CSS",
+        "description": "Styling and layout",
+        "phases": [
+          {
+            "id": "css_p1",
+            "title": "Phase 1: CSS Basics",
+            "topics": [
+              {
+                "id": "css_p1_t1",
+                "title": "Inline / internal / external CSS",
+                "requires": [],
+                "description": "Ways to apply styles."
+              },
+              {
+                "id": "css_p1_t2",
+                "title": "Selectors",
+                "requires": ["css_p1_t1"],
+                "description": "Class, ID, and element selectors."
+              },
+              {
+                "id": "css_p1_t3",
+                "title": "Colors",
+                "requires": ["css_p1_t2"],
+                "description": "Hex, RGB, and named colors."
+              },
+              {
+                "id": "css_p1_t4",
+                "title": "Units",
+                "requires": ["css_p1_t3"],
+                "description": "px, rem, em, %."
+              },
+              {
+                "id": "css_p1_t5",
+                "title": "Fonts",
+                "requires": ["css_p1_t4"],
+                "description": "Font family, weight, and size."
+              }
+            ]
+          },
+          {
+            "id": "css_p2",
+            "title": "Phase 2: Layout",
+            "topics": [
+              {
+                "id": "css_p2_t1",
+                "title": "Box model",
+                "requires": ["css_p1_t5"],
+                "description": "Margin, border, padding, content."
+              },
+              {
+                "id": "css_p2_t2",
+                "title": "Display",
+                "requires": ["css_p2_t1"],
+                "description": "Block, inline, inline-block, none."
+              },
+              {
+                "id": "css_p2_t3",
+                "title": "Position",
+                "requires": ["css_p2_t2"],
+                "description": "Relative, absolute, fixed."
+              },
+              {
+                "id": "css_p2_t4",
+                "title": "Flexbox",
+                "requires": ["css_p2_t3"],
+                "description": "One-dimensional layouts."
+              },
+              {
+                "id": "css_p2_t5",
+                "title": "Grid (basic)",
+                "requires": ["css_p2_t4"],
+                "description": "Two-dimensional layouts."
+              }
+            ]
+          },
+          {
+            "id": "css_p3",
+            "title": "Phase 3: Responsive Design",
+            "topics": [
+              {
+                "id": "css_p3_t1",
+                "title": "Media queries",
+                "requires": ["css_p2_t5"],
+                "description": "Breakpoints for different devices."
+              },
+              {
+                "id": "css_p3_t2",
+                "title": "Mobile-first design",
+                "requires": ["css_p3_t1"],
+                "description": "Designing for small screens first."
+              }
+            ]
+          },
+          {
+            "id": "css_p4",
+            "title": "Phase 4: UI Polish",
+            "topics": [
+              {
+                "id": "css_p4_t1",
+                "title": "Transitions",
+                "requires": ["css_p3_t2"],
+                "description": "Smooth state changes."
+              },
+              {
+                "id": "css_p4_t2",
+                "title": "Hover effects",
+                "requires": ["css_p4_t1"],
+                "description": "Interactive feedback."
+              },
+              {
+                "id": "css_p4_t3",
+                "title": "Simple animations",
+                "requires": ["css_p4_t2"],
+                "description": "Keyframes and animation properties."
+              }
+            ]
+          }
+        ],
+        "projectOutput": "Responsive landing page"
+      },
+      "javascript": {
+        "id": "javascript",
+        "title": "JavaScript",
+        "description": "Interactivity and logic",
+        "phases": [
+          {
+            "id": "js_p1",
+            "title": "Phase 1: Fundamentals",
+            "topics": [
+              {
+                "id": "js_p1_t1",
+                "title": "Variables",
+                "requires": [],
+                "description": "let, const, var."
+              },
+              {
+                "id": "js_p1_t2",
+                "title": "Data types",
+                "requires": ["js_p1_t1"],
+                "description": "String, Number, Boolean."
+              },
+              {
+                "id": "js_p1_t3",
+                "title": "Operators",
+                "requires": ["js_p1_t2"],
+                "description": "Arithmetic and logical operators."
+              },
+              {
+                "id": "js_p1_t4",
+                "title": "Conditions",
+                "requires": ["js_p1_t3"],
+                "description": "If/else, switch statements."
+              },
+              {
+                "id": "js_p1_t5",
+                "title": "Loops",
+                "requires": ["js_p1_t4"],
+                "description": "For, while loops."
+              }
+            ]
+          },
+          {
+            "id": "js_p2",
+            "title": "Phase 2: Functions & Data",
+            "topics": [
+              {
+                "id": "js_p2_t1",
+                "title": "Functions",
+                "requires": ["js_p1_t5"],
+                "description": "Declarations and arrow functions."
+              },
+              {
+                "id": "js_p2_t2",
+                "title": "Arrays",
+                "requires": ["js_p2_t1"],
+                "description": "Lists of data and methods."
+              },
+              {
+                "id": "js_p2_t3",
+                "title": "Objects",
+                "requires": ["js_p2_t2"],
+                "description": "Key-value pairs."
+              },
+              {
+                "id": "js_p2_t4",
+                "title": "Scope",
+                "requires": ["js_p2_t3"],
+                "description": "Global vs local scope."
+              }
+            ]
+          },
+          {
+            "id": "js_p3",
+            "title": "Phase 3: DOM Manipulation",
+            "topics": [
+              {
+                "id": "js_p3_t1",
+                "title": "DOM structure",
+                "requires": ["js_p2_t4"],
+                "description": "Tree structure of HTML."
+              },
+              {
+                "id": "js_p3_t2",
+                "title": "Query selectors",
+                "requires": ["js_p3_t1"],
+                "description": "Finding elements in the DOM."
+              },
+              {
+                "id": "js_p3_t3",
+                "title": "Events",
+                "requires": ["js_p3_t2"],
+                "description": "Clicks, submissions, and inputs."
+              },
+              {
+                "id": "js_p3_t4",
+                "title": "Event handling",
+                "requires": ["js_p3_t3"],
+                "description": "EventListeners."
+              }
+            ]
+          },
+          {
+            "id": "js_p4",
+            "title": "Phase 4: Async Basics",
+            "topics": [
+              {
+                "id": "js_p4_t1",
+                "title": "Promises",
+                "requires": ["js_p3_t4"],
+                "description": "Handling future values."
+              },
+              {
+                "id": "js_p4_t2",
+                "title": "Fetch API",
+                "requires": ["js_p4_t1"],
+                "description": "Making network requests."
+              },
+              {
+                "id": "js_p4_t3",
+                "title": "Async / Await",
+                "requires": ["js_p4_t2"],
+                "description": "Cleaner async syntax."
+              }
+            ]
+          }
+        ],
+        "projectOutput": "Interactive To-Do App"
+      }
+    }
+  },
+  "backend": {
+    "id": "backend",
+    "title": "Backend Development",
+    "description": "Server-side logic and databases.",
+    "skills": {
+      "java": {
+        "id": "java",
+        "title": "Java",
+        "description": "Robust, object-oriented programming.",
+        "phases": [
+          {
+            "id": "java_p1",
+            "title": "Phase 1: Core Java",
+            "topics": [
+              {
+                "id": "java_p1_t1",
+                "title": "JVM, JDK, JRE",
+                "requires": [],
+                "description": "The Java ecosystem."
+              },
+              {
+                "id": "java_p1_t2",
+                "title": "Variables",
+                "requires": ["java_p1_t1"],
+                "description": "Primitive types and strings."
+              },
+              {
+                "id": "java_p1_t3",
+                "title": "Control statements",
+                "requires": ["java_p1_t2"],
+                "description": "Flow control logic."
+              }
+            ]
+          },
+          {
+            "id": "java_p2",
+            "title": "Phase 2: OOP (Mandatory)",
+            "topics": [
+              {
+                "id": "java_p2_t1",
+                "title": "Classes & objects",
+                "requires": ["java_p1_t3"],
+                "description": "Blueprints and instances."
+              },
+              {
+                "id": "java_p2_t2",
+                "title": "Inheritance",
+                "requires": ["java_p2_t1"],
+                "description": "Extending classes."
+              },
+              {
+                "id": "java_p2_t3",
+                "title": "Polymorphism",
+                "requires": ["java_p2_t2"],
+                "description": "Method overriding/overloading."
+              },
+              {
+                "id": "java_p2_t4",
+                "title": "Encapsulation",
+                "requires": ["java_p2_t3"],
+                "description": "Data hiding."
+              },
+              {
+                "id": "java_p2_t5",
+                "title": "Abstraction",
+                "requires": ["java_p2_t4"],
+                "description": "Interfaces and abstract classes."
+              }
+            ]
+          },
+          {
+            "id": "java_p3",
+            "title": "Phase 3: Core Libraries",
+            "topics": [
+              {
+                "id": "java_p3_t1",
+                "title": "Strings",
+                "requires": ["java_p2_t5"],
+                "description": "String manipulation."
+              },
+              {
+                "id": "java_p3_t2",
+                "title": "Collections",
+                "requires": ["java_p3_t1"],
+                "description": "Lists, Sets, Maps."
+              },
+              {
+                "id": "java_p3_t3",
+                "title": "Exception handling",
+                "requires": ["java_p3_t2"],
+                "description": "Try, catch, finally."
+              }
+            ]
+          },
+          {
+            "id": "java_p4",
+            "title": "Phase 4: Backend Basics",
+            "topics": [
+              {
+                "id": "java_p4_t1",
+                "title": "File handling",
+                "requires": ["java_p3_t3"],
+                "description": "Reading and writing files."
+              },
+              {
+                "id": "java_p4_t2",
+                "title": "Intro to APIs",
+                "requires": ["java_p4_t1"],
+                "description": "REST principles."
+              },
+              {
+                "id": "java_p4_t3",
+                "title": "JSON handling",
+                "requires": ["java_p4_t2"],
+                "description": "Parsing and creating JSON."
+              }
+            ]
+          }
+        ],
+        "projectOutput": "Console-based management system"
+      },
+      "sql": {
+        "id": "sql",
+        "title": "SQL",
+        "description": "Database management and querying.",
+        "phases": [
+          {
+            "id": "sql_p1",
+            "title": "Phase 1: Database Fundamentals",
+            "topics": [
+              {
+                "id": "sql_p1_t1",
+                "title": "Databases",
+                "requires": [],
+                "description": "Data storage concepts."
+              },
+              {
+                "id": "sql_p1_t2",
+                "title": "Tables",
+                "requires": ["sql_p1_t1"],
+                "description": "Rows and columns."
+              },
+              {
+                "id": "sql_p1_t3",
+                "title": "Primary keys",
+                "requires": ["sql_p1_t2"],
+                "description": "Unique identifiers."
+              }
+            ]
+          },
+          {
+            "id": "sql_p2",
+            "title": "Phase 2: Queries",
+            "topics": [
+              {
+                "id": "sql_p2_t1",
+                "title": "SELECT",
+                "requires": ["sql_p1_t3"],
+                "description": "Retrieving data."
+              },
+              {
+                "id": "sql_p2_t2",
+                "title": "WHERE",
+                "requires": ["sql_p2_t1"],
+                "description": "Filtering results."
+              },
+              {
+                "id": "sql_p2_t3",
+                "title": "ORDER BY",
+                "requires": ["sql_p2_t2"],
+                "description": "Sorting data."
+              }
+            ]
+          },
+          {
+            "id": "sql_p3",
+            "title": "Phase 3: Data Operations",
+            "topics": [
+              {
+                "id": "sql_p3_t1",
+                "title": "INSERT",
+                "requires": ["sql_p2_t3"],
+                "description": "Adding new data."
+              },
+              {
+                "id": "sql_p3_t2",
+                "title": "UPDATE",
+                "requires": ["sql_p3_t1"],
+                "description": "Modifying existing data."
+              },
+              {
+                "id": "sql_p3_t3",
+                "title": "DELETE",
+                "requires": ["sql_p3_t2"],
+                "description": "Removing data."
+              }
+            ]
+          },
+          {
+            "id": "sql_p4",
+            "title": "Phase 4: Relationships",
+            "topics": [
+              {
+                "id": "sql_p4_t1",
+                "title": "Foreign keys",
+                "requires": ["sql_p3_t3"],
+                "description": "Linking tables."
+              },
+              {
+                "id": "sql_p4_t2",
+                "title": "Joins",
+                "requires": ["sql_p4_t1"],
+                "description": "Combining data from tables."
+              }
+            ]
+          }
+        ],
+        "projectOutput": "CRUD-based student database"
+      }
+    }
+  }
+}
